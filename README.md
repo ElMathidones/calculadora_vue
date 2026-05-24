@@ -15,6 +15,10 @@ https://calc-vue-app.vercel.app/
 
 A aplicação possui uma interface limpa e intuitiva, permitindo realizar operações matemáticas básicas diretamente no navegador.
 
+<p align="left">
+    <img src="src/assets/preview.png" width="700">
+</p>
+
 ---
 
 ## 🚀 Tecnologias Utilizadas
